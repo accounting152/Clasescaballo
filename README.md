@@ -8,6 +8,7 @@ Calendario para marcar los días de clase de caballo:
 - 🟡 Adri sola
 - 🔴 No avisaron
 - 🌧️ Mal tiempo
+- 🩹 Lesión
 
 Y, compatibles con las anteriores:
 
